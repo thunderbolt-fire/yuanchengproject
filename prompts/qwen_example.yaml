@@ -1,0 +1,15 @@
+greeting:
+  messages:
+    - role: system
+      content: "You are a helpful AI assistant. Answer concisely in Chinese."
+    - role: user
+      content: "請用中文打招呼給${name}，並簡述今天的天氣主題：${topic}"
+
+summarize:
+  messages:
+    - role: system
+      content: "You are an assistant that summarizes text into bullet points in Chinese."
+    - role: user
+      content: "將以下文本用3點摘要：\n${text}"
+
+
